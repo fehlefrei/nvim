@@ -17,6 +17,10 @@ function _G.gh(repo)
   return 'https://github.com/' .. repo
 end
 
+function _G.cb(repo)
+  return 'https://codeberg.org/' .. repo
+end
+
 require 'core.options'
 require 'core.colorscheme'
 require 'core.keymaps'

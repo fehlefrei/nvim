@@ -79,7 +79,7 @@ end, { desc = 'Lazy' })
 
 -- quit
 map('n', '<leader>qq', '<cmd>qa<cr>', { desc = 'Quit All' })
-map('n', '<leader>qr', '<cmd>cq<cr>', { desc = '[Q]uit and [r]estart' })
+map('n', '<leader>qr', '<cmd>restart<cr>', { desc = '[Q]uit and [r]estart' })
 
 -- options
 map('n', '<leader>uw', function()

@@ -76,8 +76,8 @@ opt.wildmode = 'longest:full,full' -- Command-line completion mode
 opt.winminwidth = 5 -- Minimum window width
 opt.wrap = false -- Disable line wrap
 
--- disables copilot autocomplete on tab
-vim.g.copilot_no_tab_map = true
+-- Set to false to disable GitHub Copilot entirely (plugin is not loaded)
+vim.g.copilot_enabled = true
 
 -- local function no_paste()
 --   return {

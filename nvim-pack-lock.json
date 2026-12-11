@@ -24,6 +24,14 @@
       "rev": "619363c30309d29ffa631e67c8183f2a72caa373",
       "src": "https://github.com/stevearc/conform.nvim"
     },
+    "copilot-lsp": {
+      "rev": "1b6d8273594643f51bb4c0c1d819bdb21b42159d",
+      "src": "https://github.com/copilotlsp-nvim/copilot-lsp"
+    },
+    "copilot.lua": {
+      "rev": "e32af8b7a41e3fc8f57e6735d3a75973b32bbab1",
+      "src": "https://github.com/zbirenbaum/copilot.lua"
+    },
     "cyberdream.nvim": {
       "rev": "b9cc88378b776f33d3ea77164716f37c3f13ef72",
       "src": "https://github.com/scottmckendry/cyberdream.nvim"
@@ -139,6 +147,10 @@
     "mason.nvim": {
       "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
       "src": "https://github.com/mason-org/mason.nvim"
+    },
+    "mini.files": {
+      "rev": "4b3db6f1bf76fc67582e8fe7b2fd04b971707b3f",
+      "src": "https://github.com/echasnovski/mini.files"
     },
     "mini.nvim": {
       "rev": "05a80b0340a92136a93ab04346cf97de3f165948",

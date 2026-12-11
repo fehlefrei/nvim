@@ -92,8 +92,10 @@ local servers = {
     ---@type lspconfig.settings.lua_ls
     settings = {},
   },
+  ts_ls = {},
   tsc = {},
   svelte = {},
+  tailwindcss = {},
   kotlin_lsp = {},
 }
 

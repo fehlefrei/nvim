@@ -3,8 +3,6 @@ vim.pack.add {
   gh 'saghen/blink.lib',
   -- { src = gh 'saghen/blink.cmp', version = vim.version.range 'v1*' },
   { src = gh 'saghen/blink.cmp' },
-  -- 'copilotlsp-nvim/copilot-lsp',
-  -- 'zbirenbaum/copilot.lua',
 }
 
 local cmp = require 'blink.cmp'
@@ -70,3 +68,41 @@ cmp.setup {
     enabled = false,
   },
 }
+
+if not vim.g.copilot_enabled then
+  return
+end
+
+vim.pack.add {
+  gh 'copilotlsp-nvim/copilot-lsp',
+  gh 'zbirenbaum/copilot.lua',
+}
+
+require('copilot').setup {
+  panel = { enabled = false },
+  suggestion = {
+    enabled = true,
+    auto_trigger = true,
+    keymap = {
+      accept = '<C-l>',
+      next = '<M-]>',
+      prev = '<M-[>',
+      dismiss = '<C-]>',
+    },
+  },
+  filetypes = { markdown = true, help = false },
+}
+
+vim.api.nvim_create_autocmd('User', {
+  pattern = 'BlinkCmpMenuOpen',
+  callback = function()
+    vim.b.copilot_suggestion_hidden = true
+  end,
+})
+
+vim.api.nvim_create_autocmd('User', {
+  pattern = 'BlinkCmpMenuClose',
+  callback = function()
+    vim.b.copilot_suggestion_hidden = false
+  end,
+})

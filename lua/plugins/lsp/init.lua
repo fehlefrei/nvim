@@ -93,7 +93,7 @@ local servers = {
     settings = {},
   },
   ts_ls = {},
-  tsc = {},
+  -- tsc = {},
   svelte = {},
   tailwindcss = {},
   kotlin_lsp = {},
